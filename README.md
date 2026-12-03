@@ -18,9 +18,8 @@ I write my lab reports in LaTeX, analysing the data in MATLAB/Simulink, rather t
 
 | Course | Repository |
 |---|---|
-| EEE 316: Power System I Lab | [power-systems-1-lab]([https://github.com/Ishtiaqeee/power-systems-1-lab](https://github.com/Ishtiaqeee/Power-System-I-Lab-Reports)) |
-| CSE 212: Computer Networks Lab | [computer-networks-lab]([https://github.com/Ishtiaqeee/computer-networks-lab](https://github.com/Ishtiaqeee/Computer-Network-Lab-Reports)) |
-| EEE 322: Control System I Lab | [control-systems-1-lab](https://github.com/Ishtiaqeee/control-systems-1-lab) |
+| EEE 316: Power System I Lab | [Power-System-I-Lab-Reports](https://github.com/Ishtiaqeee/Power-System-I-Lab-Reports) |
+| CSE 212: Computer Networks Lab | [Computer-Network-Lab-Reports](https://github.com/Ishtiaqeee/Computer-Network-Lab-Reports) |
 
 **Tools I use**
 MATLAB · Simulink · Python (developing) · LaTeX · Cisco Packet Tracer · Zotero
